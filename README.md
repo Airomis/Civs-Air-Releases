@@ -12,7 +12,7 @@ Civs-Air is derived from [Multitallented/Civs](https://github.com/Multitallented
 
 ## Installation
 
-Use Paper 26.4/26.4.1 and Java 25 with Vault and an economy plugin. The JAR creates the Civs folder and installs 254 default files on first startup. The first run fills missing files while preserving existing settings. Freight depots are disabled by default.
+Use Paper 26.4/26.4.1 and Java 25 with Vault and an economy plugin. The JAR creates the Civs folder and installs 254 default files on first startup. The first run fills missing files while preserving existing settings. The JAR automatically installs the default configuration and all 173 building paste templates. Existing custom files are preserved. Freight depots are disabled by default.
 
 ## Updating
 
