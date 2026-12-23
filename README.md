@@ -1,12 +1,18 @@
-# Civs-Air — public releases
+# Civs-Air for Paper
 
-[Download Civs-Air JAR](https://github.com/Airomis/Civs-Air-Releases/releases/latest/download/civs-1.11.6.jar) · [Release notes and checksums](https://github.com/Airomis/Civs-Air-Releases/releases/latest) · [Corresponding source](https://github.com/Airomis/Civs-Air-Releases/releases/latest/download/Civs-Air-source.zip)
+## [⬇ Download civs-1.11.6.jar](https://github.com/Airomis/Civs-Air-Releases/releases/latest/download/civs-1.11.6.jar)
+
+**Click the link above to download the latest plugin directly.** GitHub’s green **Code → Download ZIP** button downloads the repository files instead.
+
+Stop Paper, put **civs-1.11.6.jar** in the **plugins** folder, then start Paper. Back up existing data before upgrading.
+
+[Release notes](https://github.com/Airomis/Civs-Air-Releases/releases/latest) · [Checksums](https://github.com/Airomis/Civs-Air-Releases/releases/latest/download/SHA256SUMS.txt) · [Source code](https://github.com/Airomis/Civs-Air-Releases/releases/latest/download/Civs-Air-source.zip) · [Download RailSteam](https://github.com/Airomis/RailSteam-Releases/releases/latest/download/RailSteam.jar)
 
 Civs-Air is derived from [Multitallented/Civs](https://github.com/Multitallented/Civs), originally licensed under the [GNU General Public License v3](https://www.gnu.org/licenses/gpl-3.0.html). Original authorship and license notices are retained in the source archive.
 
 ## Installation
 
-Use Paper 26.4/26.4.1 and Java 25 with Vault and an economy plugin. Stop Paper, put civs-1.11.6.jar in plugins and start Paper. The JAR creates the Civs folder and installs 254 default files on first startup. No installer ZIP is needed. Back up existing data before upgrades. The first run fills missing files while preserving existing settings. Freight depots are disabled by default.
+Use Paper 26.4/26.4.1 and Java 25 with Vault and an economy plugin. The JAR creates the Civs folder and installs 254 default files on first startup. The first run fills missing files while preserving existing settings. Freight depots are disabled by default.
 
 ## Updating
 
