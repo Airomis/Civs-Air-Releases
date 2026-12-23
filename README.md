@@ -12,10 +12,27 @@ Civs-Air is derived from [Multitallented/Civs](https://github.com/Multitallented
 
 ## Installation
 
-Use Paper 26.4/26.4.1 and Java 25 with Vault, a Vault-compatible economy provider (such as EssentialsX) and a permissions provider (such as LuckPerms). The JAR creates the Civs folder and installs 254 default files on first startup. The first run fills missing files while preserving existing settings. The JAR automatically installs the default configuration and all 173 building paste templates. Existing custom files are preserved. Freight depots are disabled by default.
+Use Paper 26.4/26.4.1 and Java 25. Civs includes its own economy, so EssentialsX and Vault are optional. LuckPerms remains supported for permission management. The JAR creates the Civs folder and automatically installs defaults and all 173 building paste templates while preserving existing custom files. Freight depots are disabled by default.
+
+## Economy and existing balances
+
+Civs uses its built-in economy by default. Use /balance and /pay <player> <amount>. Operators can give, take or set funds with /eco <give|take|set> <player> <amount>.
+
+The economy settings in plugins/Civs/config.yml are:
+
+```yaml
+economy:
+  internal-enabled: true
+  starting-balance: 0.0
+  migrate-existing-balances: true
+```
+
+For an existing EssentialsX server, retain plugins/Essentials/userdata until the first Civs economy startup has successfully imported the balances. Civs preserves existing UUID accounts and full decimal precision and marks the migration complete so it cannot credit the same legacy funds again.
+
+To use another economy, set internal-enabled to false and install Vault with a compatible economy provider. If Vault is installed with the internal economy enabled, Civs makes its economy available to Vault-compatible plugins. LuckPerms also works with Civs without Vault.
 
 ## Updating
 
 The server checks the latest public stable release at startup and logs the result. Operators or the console can run /cv update to download and verify the newer JAR into Paper's update folder. Restart normally to apply the staged update. Startup never installs an update automatically.
 ### Startup validation
-Civs installs missing stock files automatically and checks the YAML, building templates and required Vault services. If a file cannot be restored or a required service is unavailable, Civs logs the problem and disables itself.
+Civs installs missing stock files automatically and checks the YAML, building templates and required services for the selected economy mode. If a required file cannot be restored or the selected external economy is unavailable, Civs logs the problem and disables itself.
