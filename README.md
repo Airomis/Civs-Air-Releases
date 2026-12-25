@@ -12,11 +12,13 @@ Civs-Air is derived from [Multitallented/Civs](https://github.com/Multitallented
 
 ## Installation
 
-Use Paper 26.4/26.4.1 and Java 25. Civs includes its own economy, so EssentialsX and Vault are optional. LuckPerms remains supported for permission management. The JAR creates the Civs folder and automatically installs defaults and the bundled building paste templates while preserving existing custom files. Freight depots are disabled by default.
+Use Paper 26.4/26.4.1 and Java 25. Civs includes its own economy, so EssentialsX and Vault are optional. LuckPerms remains supported for permission management. The JAR creates the Civs folder and automatically installs defaults and the bundled building paste templates while preserving existing custom files. Fresh installs enable player town warfare and NPC raids. NPC raid block damage and Freight Depots are disabled by default.
 
 ## Rail cargo
 
-The Receiving Dock exchanges cargo with a town warehouse through chests and hoppers. When RailSteam is installed and enabled, the Sale Bay processes the arriving train owner's active Guild Hall contract before buying goods for local shop orders. The former Coaling Tower and Ender Pearl Depot are retired.
+The Receiving Dock exchanges cargo with a town Warehouse through chests and hoppers. With RailSteam enabled, park a train on a Hold Rail inside the dock to unload directly into sorted Warehouse storage. Visitors can deliver quest cargo. Dock and town owners can also unload regular stock.
+
+Sale Bays start in sales-only mode. Use /cv sale quests on to offer delivery quests and process them first, /cv sale quests sales-first to prioritize sales, or /cv sale quests off for sales-only mode. The former Coaling Tower and Ender Pearl Depot are retired.
 
 ## Economy and existing balances
 
