@@ -12,7 +12,11 @@ Civs-Air is derived from [Multitallented/Civs](https://github.com/Multitallented
 
 ## Installation
 
-Use Paper 26.4/26.4.1 and Java 25. Civs includes its own economy, so EssentialsX and Vault are optional. LuckPerms remains supported for permission management. The JAR creates the Civs folder and automatically installs defaults and all 173 building paste templates while preserving existing custom files. Freight depots are disabled by default.
+Use Paper 26.4/26.4.1 and Java 25. Civs includes its own economy, so EssentialsX and Vault are optional. LuckPerms remains supported for permission management. The JAR creates the Civs folder and automatically installs defaults and the bundled building paste templates while preserving existing custom files. Freight depots are disabled by default.
+
+## Rail cargo
+
+The Receiving Dock exchanges cargo with a town warehouse through chests and hoppers. When RailSteam is installed and enabled, the Sale Bay processes the arriving train owner's active Guild Hall contract before buying goods for local shop orders. The former Coaling Tower and Ender Pearl Depot are retired.
 
 ## Economy and existing balances
 
