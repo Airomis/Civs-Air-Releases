@@ -20,7 +20,13 @@ The Receiving Dock exchanges cargo with a town Warehouse through chests and hopp
 
 Sale Bays start in sales-only mode. Use /cv sale quests on to offer delivery quests and process them first, /cv sale quests sales-first to prioritize sales, or /cv sale quests off for sales-only mode. The former Coaling Tower and Ender Pearl Depot are retired.
 
+## Civs books
+
+With starter books enabled, players get one Civs book on their first server join. Use /cv book for a replacement.
+
 ## Economy and existing balances
+
+Starting with v2026.12.25.2, new Civs economy accounts start at 500 coins by default. On upgrade, existing Civs accounts below 500 receive a one-time 500-coin payment.
 
 Civs uses its built-in economy by default. Use /balance and /pay <player> <amount>. Operators can give, take or set funds with /eco <give|take|set> <player> <amount>.
 
@@ -29,7 +35,7 @@ The economy settings in plugins/Civs/config.yml are:
 ```yaml
 economy:
   internal-enabled: true
-  starting-balance: 0.0
+  starting-balance: 500.0
   migrate-existing-balances: true
 ```
 
